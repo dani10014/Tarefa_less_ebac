@@ -8,16 +8,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./dist/css/main.css">
 </head>
 <body>
     <header>
-        <div class="container">
+        <div class="container px-3 pb-4 pt-4">
             <div class="branding">
                 <img src="https://via.placeholder.com/120x70" />
             </div>
             <nav>
-                <ul class="menu">
+                <ul class="menu mb-0">
                     <li>
                         <a href="#">Início</a>
                     </li>
@@ -29,9 +30,9 @@
         </div>
     </header>
     <section>
-        <div class="container">
-            <h2>Produtos</h2>
-            <ul class="products">
+        <div class="container p-0">
+            <h2 class="ps-2">Produtos</h2>
+            <ul class="products p-3">
                 <li class="product-item">
                     <img src="https://via.placeholder.com/180x180" />
                     <h4>Nome do produto</h4>
@@ -71,6 +72,18 @@
                     <a href="#" class="product-button">
                         Ver detalhes
                     </a>
+                </li>
+            </ul>
+            <h2 class="midia ps-2">
+                Contato e midia
+            </h2>
+            <ul class="bg-dark  align-items-center contato-midia ps-0">
+                <li class="d-flex">
+                    <img src="./FrontEnd m17_supportmaterial_github.svg">
+                    <img src="./FrontEnd m17_supportmaterial_instagram.svg">
+                    <img src="./FrontEnd m17_supportmaterial_linkedin.svg">
+                    <img src="./FrontEnd m17_supportmaterial_mail.svg">
+                    
                 </li>
             </ul>
         </div>
