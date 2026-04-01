@@ -1,0 +1,16 @@
+{
+  "name": "tarefa_less_ebac",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "less": "lessc --watch src/less/style.less dist/css/style.css"
+  },
+  "devDependencies": {
+    "less": "^4.6.4"
+  }
+}
